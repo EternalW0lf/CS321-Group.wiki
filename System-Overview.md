@@ -1,0 +1,45 @@
+# System Overview
+
+## Overview
+The **Restaurant Budget and Profit Optimization System (RBO)** is a web-based platform designed to help restaurant owners and managers make smarter financial and operational decisions. 
+
+Small and medium-sized restaurants often rely on intuition or spreadsheets to manage pricing, purchasing, and staffing, which can lead to inefficient spending, food waste, and reduced profit margins. RBO addresses these challenges by providing a centralized system for analyzing and optimizing restaurant operations.
+
+---
+
+## Key Capabilities
+- Upload and manage restaurant operational data  
+- Track ingredient costs and overhead expenses  
+- Analyze menu pricing and profit margins  
+- Monitor inventory trends  
+- Receive optimization recommendations for pricing and purchasing  
+
+---
+
+## How the System Works
+Through an intuitive interface, users can input or upload data related to their menu items, ingredients, and costs. The system processes this information and provides analytics and recommendations that help improve decision-making.
+
+By combining cost tracking, data analysis, and optimization techniques in one platform, RBO enables restaurant managers to:
+- Identify inefficiencies  
+- Reduce food waste  
+- Improve pricing strategies  
+- Maximize profitability  
+
+---
+
+## System Architecture
+Below is a high-level overview of the system architecture:
+
+<img width="321" height="294" alt="Screenshot 2026-03-24 at 2 01 52 PM" src="https://github.com/user-attachments/assets/9d41d5cf-5899-45ea-81c7-8b21c34094c2" />
+
+---
+
+## Data Flow
+The diagram below illustrates how data moves through the system:
+
+<img width="192" height="482" alt="Screenshot 2026-03-24 at 2 02 12 PM" src="https://github.com/user-attachments/assets/4cf6a812-93e2-46c5-82b6-a9b05e06d447" />
+
+---
+
+## Summary
+The goal of the Restaurant Budget and Profit Optimization System is to make advanced financial insights accessible and actionable for restaurant owners. By transforming raw operational data into meaningful recommendations, the system helps users run their businesses more efficiently and confidently.
