@@ -42,4 +42,4 @@ The diagram below illustrates how data moves through the system:
 ---
 
 ## Summary
-The goal of the Restaurant Budget and Profit Optimization System is to make advanced financial insights accessible and actionable for restaurant owners. By transforming raw operational data into meaningful recommendations, the system helps users run their businesses more efficiently and confidently.
+The goal of the Restaurant Budget and Profit Optimization System is to make advanced financial insights accessible and actionable for restaurant owners. By transforming raw operational data into meaningful recommendations, the system helps users run their restaurants more efficiently and confidently.
