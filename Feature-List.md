@@ -21,7 +21,7 @@ Provides a secure and persistent environment where users can manage and access t
 
 ---
 
-## Feature 2: Menu Profit Optimization ⭐ (High Priority)
+## Feature 2: Menu Profit Optimization
 
 **Target User:** Restaurant Manager / Owner  
 
