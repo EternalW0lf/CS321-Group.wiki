@@ -3,10 +3,10 @@
 ## Feature: Menu Profit Optimization
 
 ### Persona
-George Manor – A new restaurant owner trying to optimize profits.
+George Manor is a new restaurant owner trying to optimize profits.
 
 ### Scenario
-George is struggling to manage costs and pricing for his restaurant. He wants to reduce waste and improve profitability but does not know where to start.
+George is struggling to manage costs and pricing for his restaurant. He wants to reduce waste and improve profitability, but does not know where to start.
 
 ---
 
@@ -20,7 +20,7 @@ George is struggling to manage costs and pricing for his restaurant. He wants to
 ---
 
 ### Interaction with the System
-4. George inputs restaurant data including ingredients, menu items, and supplier costs into the system.  
+4. George inputs restaurant data, including ingredients, menu items, and supplier costs, into the system.  
 5. The system processes the data and calculates dish costs, profit margins, and optimization recommendations.  
 
 ---
