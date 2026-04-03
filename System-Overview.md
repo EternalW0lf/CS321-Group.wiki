@@ -50,6 +50,8 @@ The goal of the Restaurant Budget and Profit Optimization System is to make adva
 
 During Sprint 1, the main challenge was designing a user interface that matched the storyboard without implementing backend logic. The team needed to decide how to represent features like menu optimization, dashboard insights, and user accounts in a simple but realistic way for the MVP. Additionally, organizing GitHub issues, assigning responsibilities, and maintaining a clear sprint timeline required coordination among team members.
 
+---
+
 ## Implementation Summary
 
 The MVP was implemented using HTML, CSS, and JavaScript to demonstrate the user interface and workflow of the Restaurant Budget Optimizer. The `index.html` file provides the main data input interface, `results.html` displays the optimization results with tabbed sections, and `login.html` and `signup.html` simulate user account functionality. Styling is handled in `style.css`, and `script.js` manages navigation, input validation (including profit percentage), and basic user session behavior using local storage.
