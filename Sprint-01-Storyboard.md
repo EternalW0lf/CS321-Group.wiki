@@ -35,7 +35,8 @@ George is struggling to manage costs and pricing for his restaurant. He wants to
 ## Visual Representation
 Below is the consolidated storyboard illustrating the user journey:
 
-![Consolidated Storyboard](https://github.com/user-attachments/assets/f1eb9496-4e4b-4727-a398-4323ce7335f5)
+![Group StoryBoard](https://github.com/user-attachments/assets/b422603d-209f-4353-acf1-f949faf62d08)
+
 
 ---
 
