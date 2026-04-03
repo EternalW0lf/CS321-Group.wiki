@@ -54,4 +54,4 @@ During Sprint 1, the main challenge was designing a user interface that matched 
 
 ## Implementation Summary
 
-The MVP was implemented using HTML, CSS, and JavaScript to demonstrate the user interface and workflow of the Restaurant Budget Optimizer. The `index.html` file provides the main data input interface, `results.html` displays the optimization results with tabbed sections, and `login.html` and `signup.html` simulate user account functionality. Styling is handled in `style.css`, and `script.js` manages navigation, input validation (including profit percentage), and basic user session behavior using local storage.
+The MVP was implemented using HTML, CSS, and JavaScript to demonstrate the user interface and workflow of the Restaurant Budget Optimizer. The `index.html` file provides the main data input interface, `results.html` displays the optimization results with tabbed sections, and `login.html` and `signup.html` simulate user account functionality. Styling is handled in `style.css`, and `script.js` manages navigation, input validation, and basic user session behavior using local storage.
