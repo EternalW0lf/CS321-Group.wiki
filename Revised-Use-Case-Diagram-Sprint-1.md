@@ -6,6 +6,7 @@ Changes:
 2. Supplier was removed as a user since our site does not directly interact with suppliers. We only offer suggestions to the user. 
 
 # Use Cases: 
-1. In addition to login and create account, user can also input CSVs and input profit goals. 
-2. The input CSV can be for menu data or customer data. This is all used in combination with the profit goal to analyze the data. 
-3. Tracking ingredient costs, optimizing profits, and viewing analytics occur after the data is analyze. 
+1. In addition to login and create account, user can also input CSVs and input profit goals. [Feature 4](https://github.com/EternalW0lf/CS321-Group/issues/4)
+2. The input CSV can be for menu data or customer data. [Feature 4](https://github.com/EternalW0lf/CS321-Group/issues/4)
+3. Menu data and Customer data are used in combination with the profit goal to analyze the data. [Feature 2](https://github.com/EternalW0lf/CS321-Group/issues/3)
+4. Tracking ingredient costs, optimizing profits, and viewing analytics occur after the data is analyze. [Feature 2](https://github.com/EternalW0lf/CS321-Group/issues/3)
