@@ -16,3 +16,5 @@
   - Generated dynamic bar graph
   - Added trend insight summary
 - Improved UI with CSV format hints and structured upload sections
+- Added user login and session handling (localStorage)
+  - Implemented analysis history with save and reload functionality
