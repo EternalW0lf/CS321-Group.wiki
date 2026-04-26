@@ -17,7 +17,7 @@ Small and medium-sized restaurants often rely on intuition or spreadsheets to ma
 ---
 
 ## How the System Works
-Through an intuitive interface, users can input or upload data related to their menu items, ingredients, and costs. The system processes this information and provides analytics and recommendations that help improve decision-making.
+Through an intuitive interface, users can input or upload data related to their menu items, ingredients, and costs. The system processes uploaded CSV data (menu items, ingredients, and customer trends) and generates analytics such as profit margins, pricing recommendations, and demand trends. These insights are presented through a dynamic dashboard with overview, item-level, and trend-based views.
 
 By combining cost tracking, data analysis, and optimization techniques in one platform, RBO enables restaurant managers to:
 - Identify inefficiencies  
@@ -54,4 +54,4 @@ During Sprint 1, the main challenge was designing a user interface that matched 
 
 ## Implementation Summary
 
-The MVP was implemented using HTML, CSS, and JavaScript to demonstrate the user interface and workflow of the Restaurant Budget Optimizer. The `index.html` file provides the main data input interface, `results.html` displays the optimization results with tabbed sections, and `login.html` and `signup.html` simulate user account functionality. Styling is handled in `style.css`, and `script.js` manages navigation, input validation, and basic user session behavior using local storage.
+The MVP was implemented using HTML, CSS, and JavaScript to demonstrate the user interface and workflow of the Restaurant Budget Optimizer. The `index.html` file provides the main data input interface, `results.html` displays the optimization results with tabbed sections, and `login.html` and `signup.html` where the user can sign up/log in to save past analyses. Styling is handled in `style.css`, and `script.js` manages navigation, input validation, and basic user session behavior using local storage. 
