@@ -9,15 +9,18 @@ The Restaurant Budget and Profit Optimization System (RBO) is composed of severa
 **Target User:** Restaurant Manager / Owner  
 
 **Description:**  
-Allows users to securely create accounts, log in, and store their restaurant data for future use.
+Allows users to create accounts, log in, and store their restaurant data and analysis results for future use.
 
 **Key Functions:**
 - User registration and login  
-- Basic authentication and data security  
-- Save and retrieve restaurant data  
+- Basic authentication using localStorage  
+- Session-based UI updates (welcome message, navigation changes)  
+- Save and retrieve restaurant data and analysis results  
+- View past analyses in a dedicated history page  
+- Reload previous analyses into the results dashboard  
 
 **Value:**  
-Provides a secure and persistent environment where users can manage and access their data across sessions.
+Provides a persistent environment where users can manage, access, and revisit their data and analyses across sessions, improving efficiency and decision-making.
 
 ---
 
@@ -70,25 +73,6 @@ Allows users to input restaurant data either manually or by uploading files.
 
 **Value:**  
 Simplifies data input and ensures the system has accurate information for analysis.
-
----
-
-## Feature 5: User Authentication & Analysis History
-
-**Target User:** Restaurant Manager / Owner  
-
-**Description:**  
-Allows users to create accounts, log in, and store their past analysis results for future access.
-
-**Key Functions:**
-- User signup and login using localStorage  
-- Session-based UI updates (e.g., welcome message, navigation changes)  
-- Save analysis results per user  
-- View past analyses in a dedicated history page  
-- Reload previous analyses into the results dashboard  
-
-**Value:**  
-Enables users to revisit previous analyses without re-uploading data, improving efficiency and supporting better decision-making over time.
 
 ---
 
