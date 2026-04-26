@@ -73,11 +73,22 @@ Simplifies data input and ensures the system has accurate information for analys
 
 ---
 
-Feature 5: User Authentication & History
+## Feature 5: User Authentication & Analysis History
 
-- Users can sign up and log in (localStorage-based)
-- Analyses are saved per user
-- Users can view and reload past analyses
+**Target User:** Restaurant Manager / Owner  
+
+**Description:**  
+Allows users to create accounts, log in, and store their past analysis results for future access.
+
+**Key Functions:**
+- User signup and login using localStorage  
+- Session-based UI updates (e.g., welcome message, navigation changes)  
+- Save analysis results per user  
+- View past analyses in a dedicated history page  
+- Reload previous analyses into the results dashboard  
+
+**Value:**  
+Enables users to revisit previous analyses without re-uploading data, improving efficiency and supporting better decision-making over time.
 
 ---
 
