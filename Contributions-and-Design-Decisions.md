@@ -7,6 +7,8 @@
 - Created dynamic results dashboard
 - Developed customer trends visualization
 - Added CSV validation and format guidance
+- Implemented user authentication (login/signup)
+- Developed analysis history feature (save/reload per user)
 
 ### Design Decisions
 
