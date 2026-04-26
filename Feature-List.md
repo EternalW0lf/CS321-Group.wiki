@@ -73,6 +73,14 @@ Simplifies data input and ensures the system has accurate information for analys
 
 ---
 
+Feature 5: User Authentication & History
+
+- Users can sign up and log in (localStorage-based)
+- Analyses are saved per user
+- Users can view and reload past analyses
+
+---
+
 ## Summary
 
 These features work together to provide a complete system that supports restaurant managers in tracking costs, analyzing performance, and optimizing profitability.
