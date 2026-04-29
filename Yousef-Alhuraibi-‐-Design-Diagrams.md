@@ -11,6 +11,7 @@
 
 
 ### 4) Sequence Diagram — Manual Entry Analysis Flow
-<img width="250" height="150" alt="Sequence Diagram_ Analyze Manual Data" src="https://github.com/user-attachments/assets/b7ac778f-4a24-4b69-9391-1eab680389ff" />
+<img width="1920" height="1152" alt="Sequence Diagram_ Analyze Manual Data (1)" src="https://github.com/user-attachments/assets/005668b6-8aaf-4d42-9164-e1ffb369779d" />
+
 
 
