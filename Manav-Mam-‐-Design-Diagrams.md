@@ -3,7 +3,7 @@
 
 
 ## 2. Conceptual Class Diagram
-<img width="328" height="354" alt="Screenshot 2026-04-29 at 2 46 57 PM" src="https://github.com/user-attachments/assets/b80e4c52-5cc9-48ed-afd6-24dbbb3cf794" />
+<img width="320" height="349" alt="Screenshot 2026-04-29 at 2 50 00 PM" src="https://github.com/user-attachments/assets/e3685ce6-f8e9-4b18-887f-b2e021efd57f" />
 
 
 ## 3. Detailed Class Diagram
