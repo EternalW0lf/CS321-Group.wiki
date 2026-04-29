@@ -12,3 +12,5 @@
 
 ## 4. Sequence Diagram
 [image]
+
+Reviewed and approved by: Yousef Alhuraibi
