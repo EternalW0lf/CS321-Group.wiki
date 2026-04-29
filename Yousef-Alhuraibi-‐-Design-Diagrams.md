@@ -3,7 +3,8 @@
 <img width="960" height="720" alt="Conceptual Class Diagram" src="https://github.com/user-attachments/assets/d8bf19a0-7c29-4610-978b-fadac0caa681" />
 
 ### 2) Detailed Module Diagram — Manual Entry Implementation
-<img width="983" height="784" alt="Detailed Class _ Module Diagram" src="https://github.com/user-attachments/assets/6499e789-ed0c-42f4-b960-d7ebaa86c6e2" />
+<img width="983" height="784" alt="Detailed Class _ Module Diagram (1)" src="https://github.com/user-attachments/assets/2a32adbd-edab-42d4-a0bd-c96e5e2370cb" />
+
 
 
 ### 3) Sequence Diagram — Manual Entry Row Creation
