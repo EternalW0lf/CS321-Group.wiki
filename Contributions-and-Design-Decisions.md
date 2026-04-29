@@ -10,17 +10,39 @@
 - Implemented user authentication (login/signup)
 - Developed analysis history feature (save/reload per user)
 
-### Yousef Web
+### Yousef Alhuraibi
+
 - Implemented manual data entry for menu items, ingredients, and customer data
 - Developed dynamic form inputs (add/remove rows)
 - Integrated manual input with the existing analysis methods
 - Ensured compatibility between manual data and CSV-based processing
 - Improved user flexibility by supporting both CSV and manual input methods
 
+### Prashiddha Subedi
+
+- Added “Clear All” functionality for manual input fields
+- Improved usability of manual data entry forms
+
+### Roshan Kunwar
+
+- Implemented file removal for individual uploaded CSVs
+- Added result download functionality
+- Added profit evaluation indicators (e.g., low/high profit feedback)
+- Strengthened CSV format validation and input constraints
+
+### Brian Mach
+- Fixed analysis history saving bug (ensured proper function call)
+- Implemented sorting of past analyses (newest to oldest)
+- Added ability to delete saved analyses from history
+- Contributed to system design discussions and data handling decisions
+
 
 ### Design Decisions
 
 - CSV input was chosen for flexibility and real-world usability
-- LocalStorage used to pass data between pages without backend
-- Trends aggregated by month for clarity
-- Dynamic UI generation supports any number of menu items
+- Manual data entry was added to support users without prepared datasets
+- LocalStorage was used to persist user sessions and analysis history without a backend
+- Trends were aggregated by month for clarity and simplicity
+- Dynamic UI generation supports any number of menu items and inputs
+- Input validation ensures correct CSV formatting and reduces user errors
+- History management (save, sort, delete) improves usability and data organization
