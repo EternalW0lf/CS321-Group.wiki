@@ -7,7 +7,8 @@
 
 
 ## 3. Detailed Class Diagram
-[image]
+<img width="439" height="536" alt="Screenshot 2026-04-29 at 3 38 10 PM" src="https://github.com/user-attachments/assets/c407ece9-9c55-48d2-b0bc-76e6f96a6094" />
+
 
 ## 4. Sequence Diagram
 [image]
