@@ -8,16 +8,18 @@ Small and medium-sized restaurants often rely on intuition or spreadsheets to ma
 ---
 
 ## Key Capabilities
-- Upload and manage restaurant operational data  
-- Track ingredient costs and overhead expenses  
-- Analyze menu pricing and profit margins  
-- Monitor inventory trends  
-- Receive optimization recommendations for pricing and purchasing  
+- Upload or manually enter restaurant data  
+- Track ingredient costs and analyze menu profitability  
+- Generate pricing recommendations based on target profit  
+- Visualize customer demand trends over time  
+- Save, reload, and manage past analyses  
+- Download analysis results  
 
 ---
 
 ## How the System Works
-Through an intuitive interface, users can input or upload data related to their menu items, ingredients, and costs. The system processes uploaded CSV data (menu items, ingredients, and customer trends) and generates analytics such as profit margins, pricing recommendations, and demand trends. These insights are presented through a dynamic dashboard with overview, item-level, and trend-based views.
+
+Through an intuitive interface, users can either upload CSV files or manually enter data related to menu items, ingredients, and customer trends. The system processes this data and generates analytics such as profit margins, pricing recommendations, and demand trends. Results are displayed in a dynamic dashboard, and users can save, reload, or manage past analyses when logged in.
 
 By combining cost tracking, data analysis, and optimization techniques in one platform, RBO enables restaurant managers to:
 - Identify inefficiencies  
@@ -48,10 +50,10 @@ The goal of the Restaurant Budget and Profit Optimization System is to make adva
 
 ## Challenges
 
-During Sprint 1, the main challenge was designing a user interface that matched the storyboard without implementing backend logic. The team needed to decide how to represent features like menu optimization, dashboard insights, and user accounts in a simple but realistic way for the MVP. Additionally, organizing GitHub issues, assigning responsibilities, and maintaining a clear sprint timeline required coordination among team members.
+During Sprint 1, the main challenge was designing a user interface that matched the storyboard without implementing backend logic. The team needed to decide how to represent features like menu optimization, dashboard insights, and user accounts in a simple but realistic way for the MVP. Additionally, organizing GitHub issues, assigning responsibilities, and maintaining a clear sprint timeline required coordination among team members. During Sprint 2, additional challenges included integrating manual data entry with CSV-based processing, ensuring consistent data validation across multiple input methods, and managing persistent data storage using localStorage for user sessions and analysis history.
 
 ---
 
 ## Implementation Summary
 
-The MVP was implemented using HTML, CSS, and JavaScript to demonstrate the user interface and workflow of the Restaurant Budget Optimizer. The `index.html` file provides the main data input interface, `results.html` displays the optimization results with tabbed sections, and `login.html` and `signup.html` where the user can sign up/log in to save past analyses. Styling is handled in `style.css`, and `script.js` manages navigation, input validation, and basic user session behavior using local storage. 
+The MVP was implemented using HTML, CSS, and JavaScript to demonstrate the user interface and workflow of the Restaurant Budget Optimizer. The `index.html` file provides the main data input interface, `results.html` displays the optimization results with tabbed sections, and `login.html` and `signup.html` where the user can sign up/log in to save past analyses. Styling is handled in `style.css`, while `script.js` manages navigation, input validation, data processing (CSV and manual input), analysis calculations, and user session and history management using localStorage.
