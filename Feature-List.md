@@ -35,7 +35,7 @@ Analyzes menu items, ingredient costs, and pricing to determine profitability an
 - Calculate cost of each dish  
 - Compute profit margins  
 - Recommend optimal menu pricing  
-- Suggest ingredient purchasing quantities  
+- Provide insights on demand based on customer trends  
 
 **Value:**  
 Helps users maximize profit while minimizing waste through data-driven decision-making.
@@ -51,8 +51,8 @@ Provides a visual interface displaying key financial and operational metrics for
 
 **Key Functions:**
 - Display profit margins and cost breakdowns  
-- Show ingredient cost trends  
-- Visualize projected profits  
+- Show top-performing menu items  
+- Visualize customer demand trends over time
 
 **Value:**  
 Enables users to quickly understand business performance and make informed decisions.
@@ -69,10 +69,31 @@ Allows users to input restaurant data either manually or by uploading files.
 **Key Functions:**
 - Upload CSV files with restaurant data  
 - Parse and validate data  
-- Manual entry of menu items, ingredients, and costs  
+- Manual entry of menu items, ingredients, and customer trends  
+- Add/remove/clear manual input fields  
+- Validate input format to prevent errors  
 
 **Value:**  
 Simplifies data input and ensures the system has accurate information for analysis.
+
+---
+
+## Feature 5: Analysis History & Export
+
+**Target User:** Restaurant Manager / Owner  
+
+**Description:**  
+Allows users to store, manage, and revisit past analyses.
+
+**Key Functions:**
+- Save analysis results per user  
+- View past analyses in the history page  
+- Reload previous analyses  
+- Delete saved analyses  
+- Download analysis results  
+
+**Value:**  
+Improves usability by allowing users to track performance over time and revisit past insights.
 
 ---
 
