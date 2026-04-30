@@ -59,3 +59,15 @@ Although responsibilities were divided by feature, team members collaborated to 
 - Dynamic UI generation supports any number of menu items and inputs
 - Input validation ensures correct CSV formatting and reduces user errors
 - History management (save, sort, delete) improves usability and data organization
+
+### Design Diagram Responsibilities
+
+Each team member created their own set of four design diagrams, including:
+- Layered Architecture Diagram  
+- Conceptual Class Diagram  
+- Detailed Class Diagram  
+- Sequence Diagram  
+
+These diagrams were developed based on the system’s implementation to ensure consistency between design and code.  
+
+Each diagram set was reviewed and verified by another team member, and approval was documented in the repository to satisfy the verification requirement.
