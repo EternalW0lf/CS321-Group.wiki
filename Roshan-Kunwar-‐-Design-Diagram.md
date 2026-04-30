@@ -10,4 +10,4 @@
 #### Sequence Diagram: View History
 <img width="1019" height="508" alt="image" src="https://github.com/user-attachments/assets/89d683d2-7937-4616-91cc-0b20a86169a2" />
 
-Reviewed and approved by Manav Mam
+Reviewed and Approved by: Manav Mam
