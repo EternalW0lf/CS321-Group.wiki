@@ -16,6 +16,6 @@
 ## Design Diagrams
 
 - [Manav Mam - Design Diagrams](Manav-Mam-‐-Design-Diagrams)
-- [Yousef Alhuraibi - Design Diagrams](Roshan Kunwar ‐ Design Diagram)
-- [Roshan Kunwar - Design Diagrams](Yousef Alhuraibi ‐ Design Diagrams)
-- [Brian Mach - Design Diagrams](Brian Mach‐Design Diagrams)
+- [Yousef Alhuraibi - Design Diagrams](Roshan-Kunwar-‐-Design-Diagram)
+- [Roshan Kunwar - Design Diagrams](Yousef-Alhuraibi-‐-Design-Diagrams)
+- [Brian Mach - Design Diagrams](Brian-Mach‐Design-Diagrams)
