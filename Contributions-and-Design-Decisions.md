@@ -31,6 +31,10 @@
 - Added result download functionality
 - Added profit evaluation indicators (e.g., low/high profit feedback)
 - Strengthened CSV format validation and input constraints
+- Added ability to name analyses
+- Implemented detailed result feedback for each menu item
+- Added ingredient breakdown display in results dashboard
+- Improved user experience with clearer output explanations
 
 ### Brian Mach
 - Fixed analysis history saving bug (ensured proper function call)
