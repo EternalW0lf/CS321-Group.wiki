@@ -20,8 +20,10 @@
 
 ### Prashiddha Subedi
 
-- Added “Clear All” functionality for manual input fields
-- Improved usability of manual data entry forms
+- Added “Clear All” functionality to reset manual input fields and uploaded file selections
+- Added “Load Sample Data” functionality for quick testing and demo use
+- Improved the upload page workflow by making it easier to restart or test an analysis
+
 
 ### Roshan Kunwar
 
