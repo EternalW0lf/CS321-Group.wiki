@@ -18,5 +18,3 @@ The main reused software component was **Papa Parse**, an open-source JavaScript
 - It reduced the need to write a custom CSV parser.
 - It improved reliability when handling uploaded CSV data.
 - It allowed the team to focus on business logic, validation, dashboard features, and user experience.
-
-No code was reused from other teams.
