@@ -13,6 +13,8 @@
   - Menu item tabs generated from uploaded data  
   - Overview metrics (total profit, average margin, top item)  
   - Item-specific insights  
+  - Added the ability to name analyses for better organization in history
+  - Enhanced results dashboard with detailed feedback and ingredient breakdown per menu item
 
 - Implemented customer trends visualization:
   - Aggregated monthly demand  
