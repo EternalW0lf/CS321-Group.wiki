@@ -10,3 +10,5 @@
 
 #### 4)Sequence Diagram - Clear All Input Flow
 <img width="2812" height="2084" alt="page4" src="https://github.com/user-attachments/assets/b8cdbc8c-8036-4234-9f21-6f77079e9898" />
+
+Reviewed and approved by: Roshan Kunwar
