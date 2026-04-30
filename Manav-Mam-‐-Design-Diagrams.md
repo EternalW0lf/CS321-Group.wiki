@@ -11,6 +11,7 @@
 
 
 ## 4. Sequence Diagram
-[image]
+<img width="476" height="233" alt="Screenshot 2026-04-29 at 10 21 56 PM" src="https://github.com/user-attachments/assets/b44e6ca4-accd-4fdf-97f9-5e7bb0574efd" />
+
 
 Reviewed and approved by: Yousef Alhuraibi
