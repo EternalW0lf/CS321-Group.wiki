@@ -1,3 +1,7 @@
+### Notes on Changes
+
+Most changes were identified during Sprint 2 development and testing phases as new usability needs and edge cases emerged (e.g., lack of CSV availability, need for clearer feedback, and improved data management). The team accommodated these changes by incrementally extending the system while maintaining compatibility with the existing architecture, ensuring that new features (manual input, history, validation improvements) integrated cleanly with the original design.
+
 ## Change Log – Sprint 2
 
 - Implemented CSV parsing for menu items, ingredients, and customer trend data using Papa Parse  
