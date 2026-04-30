@@ -55,7 +55,7 @@ The goal of the Restaurant Budget and Profit Optimization System is to make adva
 - [Feature 3: Interactive Dashboard](https://github.com/EternalW0lf/CS321-Group/issues/2)
 - [Feature 4: Data Parser](https://github.com/EternalW0lf/CS321-Group/issues/4)
 - [Feature 5: Analysis History & Export](https://github.com/EternalW0lf/CS321-Group/issues/17)
-- [Feature 6: Analysis History & Export](#17)
+- Feature 6: Analysis History & Export (#17)
 
 ---
 
