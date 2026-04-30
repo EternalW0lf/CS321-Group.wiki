@@ -71,3 +71,5 @@ Each team member created their own set of four design diagrams, including:
 These diagrams were developed based on the system’s implementation to ensure consistency between design and code.  
 
 Each diagram set was reviewed and verified by another team member, and approval was documented in the repository to satisfy the verification requirement.
+
+The implementation was tested to ensure that the system runs correctly and remains consistent with the design diagrams.
