@@ -48,6 +48,17 @@ The goal of the Restaurant Budget and Profit Optimization System is to make adva
 
 ---
 
+## Related Feature Issues
+
+- [Feature 1: User Account](https://github.com/EternalW0lf/CS321-Group/issues/1)
+- [Feature 2: Menu Profit Optimization](https://github.com/EternalW0lf/CS321-Group/issues/3)
+- [Feature 3: Interactive Dashboard](https://github.com/EternalW0lf/CS321-Group/issues/2)
+- [Feature 4: Data Parser](https://github.com/EternalW0lf/CS321-Group/issues/4)
+- [Feature 5: Analysis History & Export](https://github.com/EternalW0lf/CS321-Group/issues/17)
+- [Feature 6: Analysis History & Export](#17)
+
+---
+
 ## Challenges
 
 During Sprint 1, the main challenge was designing a user interface that matched the storyboard without implementing backend logic. The team needed to decide how to represent features like menu optimization, dashboard insights, and user accounts in a simple but realistic way for the MVP. Additionally, organizing GitHub issues, assigning responsibilities, and maintaining a clear sprint timeline required coordination among team members. During Sprint 2, additional challenges included integrating manual data entry with CSV-based processing, ensuring consistent data validation across multiple input methods, and managing persistent data storage using localStorage for user sessions and analysis history.
