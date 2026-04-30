@@ -12,3 +12,10 @@
 - [Contributions and Design Decisions](Contributions-and-Design-Decisions)
 - [Software Reuse](Software-Reuse)
 - [How to Use](How-to-Use)
+
+## Design Diagrams
+
+- [Manav Mam - Design Diagrams](Manav Mam ‐ Design Diagrams)
+- [Yousef Alhuraibi - Design Diagrams](Roshan Kunwar ‐ Design Diagram)
+- [Roshan Kunwar - Design Diagrams](Yousef Alhuraibi ‐ Design Diagrams)
+- [Brian Mach - Design Diagrams](Brian Mach‐Design Diagrams)
