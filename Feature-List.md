@@ -53,6 +53,8 @@ Provides a visual interface displaying key financial and operational metrics for
 - Display profit margins and cost breakdowns  
 - Show top-performing menu items  
 - Visualize customer demand trends over time
+- Display ingredient breakdown per menu item
+- Provide feedback on profitability and performance
 
 **Value:**  
 Enables users to quickly understand business performance and make informed decisions.
